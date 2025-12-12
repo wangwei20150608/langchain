@@ -1,0 +1,12 @@
+langchain
+langchain-community
+chromadb
+python-dotenv
+pypdf
+unstructured
+sentence-transformers
+requests
+streamlit
+fastapi
+uvicorn
+pydantic
